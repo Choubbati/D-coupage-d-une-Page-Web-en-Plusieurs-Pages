@@ -19,19 +19,19 @@
         <nav>
             <div class="logo">E-ARENA</div>
             <ul class="nav-links">
-               <li><a href="/pages/Accueil.html">Accueil</a></li>
+               <li><a href="/pages/index.html">Accueil</a></li>
                 <li><a href="/pages/tournois.html">Tournois</a></li>
                 <li><a href="/pages/equipes.html">Équipes</a></li>
                 <li><a href="/pages/actualites.html">Actualités</a></li>
                 <li><a href="/pages/contact.html">Contact</a></li>
-                <li><a href="/pages/about.html">about</a></li>
+                <li><a href="/pages/about.html">À propos</a></li>
 
             </ul>
         </nav>
     </header>
     <!-- Formule -->
     <section>
-        <h2 class="section-title">Inscription à un tournoi</h2>
+        <h2 class="section-title">Contactez-nous</h2>
         <div class="formulaire">
             <form>
                 
@@ -46,19 +46,14 @@
                 <input type="email" id="email" name="email" placeholder="exemple@mail.com" required>
                 </div>
 
-               <div class="info"></div>
-                <label class="role" for="role">Je suis :</label>
-                <select id="role" name="role">
-                    <option value="joueur">Joueur</option>
-                    <option value="équipe">Équipe</option>
-                    <option value="spectateur">Spectateur</option>
-                </select>
 
-               <div class="info"> <label>
-                    <input type="checkbox" name="newsletter"> S’abonner à la newsletter
-                </label></div>
+               <div class="info">
+                   <label for="message">Message :</label>
+                        <textarea name="message" id="message" rows="6" placeholder="Entrez votre message" required></textarea>
 
-                <button type="submit" class="btn">S’inscrire</button>
+               </div>
+
+                <button type="submit" class="btn">Envoyer</button>
             </form>
 
 

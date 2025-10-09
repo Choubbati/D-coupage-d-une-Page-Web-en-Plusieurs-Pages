@@ -292,6 +292,7 @@ section {
     margin-bottom: 1rem;
 }
 
+/* partie button d'inscription dans tournois */
 .prize-pool {
     background: var(--gradient-2);
     padding: 0.5rem 1rem;
@@ -300,6 +301,15 @@ section {
     font-weight: bold;
     margin-top: 1rem;
 }
+.prize-info a{
+    color: white;
+    width: 150px;
+    text-align: center;
+    text-decoration: none;
+    font-weight: bold;
+    margin-left: 20px;
+}
+
 
 /* Équipes */
 .teams-grid {
@@ -508,7 +518,7 @@ footer {
     border-top: 1px solid rgba(255, 255, 255, 0.1);
     color: var(--text-secondary);
 }
-/* page contact */
+/* page contact et page inscription*/
 
 .formulaire{
     position: relative;
@@ -540,6 +550,15 @@ footer {
     border-radius: 30px;
     text-align: center;
     color: wheat;
+}
+
+.formulaire .info textarea{
+    border: 1px solid white;
+    border-radius: 10px;
+    color: white;
+    background: transparent;
+    text-align: center;
+    align-content: center;
 }
 
 .role{
